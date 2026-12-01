@@ -7,8 +7,8 @@
 image plus Alpine's security updates.
 
 ```bash
-docker pull morsalin1342/adminer:6.3.0
-docker run --rm -p 127.0.0.1:8080:8080 morsalin1342/adminer:6.3.0
+docker pull morsalin1342/adminer:6.3.1
+docker run --rm -p 127.0.0.1:8080:8080 morsalin1342/adminer:6.3.1
 ```
 
 **Platform:** linux/amd64 only. `morsalin1342/adminer` on Docker Hub and `ghcr.io/morsalin1342/adminer` on GitHub Container Registry are the same image, pushed by the same build with the same digest; pull whichever you prefer.
@@ -31,7 +31,7 @@ stops the push (see [Publishing](#publishing)).
 
 | Tag | Adminer | Base |
 |---|---|---|
-| `6.3.0`, `latest` | 6.3.0 | `adminer:6.3.0-standalone` |
+| `6.3.1`, `latest` | 6.3.1 | `adminer:6.3.1-standalone` |
 
 ## Publishing
 

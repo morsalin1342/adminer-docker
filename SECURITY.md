@@ -4,7 +4,7 @@
 
 | Version | Supported          |
 |---------|--------------------|
-| 6.3.0   | :white_check_mark: |
+| 6.3.1   | :white_check_mark: |
 
 ## Reporting a Vulnerability
 

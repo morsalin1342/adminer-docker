@@ -3,9 +3,9 @@
 # The official image is pinned by tag and digest, so a rebuild never changes what it is built
 # on. To move forward: bump ADMINER_VERSION and the digest together
 # (docker buildx imagetools inspect adminer:<version>-standalone).
-ARG ADMINER_VERSION=6.3.0
+ARG ADMINER_VERSION=6.3.1
 
-FROM adminer:${ADMINER_VERSION}-standalone@sha256:037125c2bc4836b4917d4fd08a16f817eac2848778c4e9aab87a8340aef08dfd
+FROM adminer:${ADMINER_VERSION}-standalone@sha256:7fee0b5a0992f5641b47d4dc788468dbf044fd0487a57500b349f135dbd65886
 
 ARG ADMINER_VERSION
 
@@ -17,7 +17,7 @@ USER root
 # PHP and the entrypoint stay as the official image ships them.
 RUN apk upgrade --no-cache
 
-# Adminer is "Apache License 2.0 or GPL 2.0" (its LICENSE file, v6.3.0). The image carries it.
+# Adminer is "Apache License 2.0 or GPL 2.0" (its LICENSE file, v6.3.1). The image carries it.
 COPY ADMINER-LICENSE /licenses/adminer-LICENSE
 
 # licenses is empty on purpose. The repository's own files are MIT, but the image
