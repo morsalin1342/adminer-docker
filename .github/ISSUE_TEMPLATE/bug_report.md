@@ -7,7 +7,7 @@ assignees: ''
 ---
 
 **Image tag(s) affected**
-<!-- e.g. morsalin1342/adminer:6.3.0 -->
+<!-- e.g. morsalin1342/adminer:6.3.1 -->
 
 **Describe the bug**
 <!-- A clear description of what's wrong -->

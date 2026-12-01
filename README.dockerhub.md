@@ -3,13 +3,13 @@
 The official [Adminer](https://www.adminer.org/) database tool image plus Alpine security updates.
 
 ```bash
-docker pull morsalin1342/adminer:6.3.0
-docker run --rm -p 127.0.0.1:8080:8080 morsalin1342/adminer:6.3.0
+docker pull morsalin1342/adminer:6.3.1
+docker run --rm -p 127.0.0.1:8080:8080 morsalin1342/adminer:6.3.1
 ```
 
 **Platform:** linux/amd64 only. `morsalin1342/adminer` on Docker Hub and `ghcr.io/morsalin1342/adminer` on GitHub Container Registry are the same image, pushed by the same build with the same digest; pull whichever you prefer.
 
-- Adminer, PHP and the entrypoint are the official `adminer:6.3.0-standalone` ones, pinned by digest.
+- Adminer, PHP and the entrypoint are the official `adminer:6.3.1-standalone` ones, pinned by digest.
 - One extra step: `apk upgrade`, so Alpine's fixes are in without waiting for the next official release.
 - Runs as the unprivileged `adminer` user on port 8080.
 - It has no sign-in restriction of its own: keep port 8080 off the internet and put it behind something that does.
